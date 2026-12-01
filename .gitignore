@@ -1,5 +1,6 @@
 # Raw input stays local.
 data/*
+!data/.gitkeep
 /prices*.csv
 
 # Generated row-level data and temporary processing files.
