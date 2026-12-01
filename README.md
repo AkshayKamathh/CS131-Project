@@ -10,7 +10,7 @@ over a shared date window.
 
 From the project directory, using Bash and standard Unix tools:
 
-    bash analyze.sh "/path/to/instructor/prices.csv" results
+    bash analyze.sh data/prices.csv results 
 
 Choose a new output directory for each run. Keep the instructor CSV local.
 See README.txt for output descriptions and docs/test-results.txt for the

@@ -4,7 +4,7 @@ Team: Akshay K, Yogi C, Tomo S, Phu H
 Requirements: Bash, awk, sort, and standard Unix utilities.
 Run from the project directory:
 
-    bash analyze.sh "/path/to/instructor/prices.csv" results
+    bash analyze.sh data/prices.csv results
 
 Use the instructor's altered CSV. The second argument must name a new
 directory. For another run, use a different name such as results-rerun.

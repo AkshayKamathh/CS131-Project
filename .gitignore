@@ -1,5 +1,5 @@
 # Raw input stays local.
-/data/
+data/*
 /prices*.csv
 
 # Generated row-level data and temporary processing files.
