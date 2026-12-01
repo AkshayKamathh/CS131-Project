@@ -2,6 +2,7 @@ CS 131 Final Project | Data Alchemists
 Team: Akshay K, Yogi C, Tomo S, Phu H
 
 Requirements: Bash, awk, sort, and standard Unix utilities.
+Place the raw dataset (prices*.csv) inside the data/ directory before running the pipeline.
 Run from the project directory:
 
     bash analyze.sh data/prices.csv results

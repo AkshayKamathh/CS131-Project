@@ -6,6 +6,10 @@ This project uses Bash and awk to clean the instructor's altered stock-price
 CSV, summarize monthly trading volume, and rank adjusted-close changes
 over a shared date window.
 
+## Data setup
+
+Place your raw dataset file at `data/prices.csv` before running the script (the `data/` folder is kept in the repository, while local CSV files are ignored by `.gitignore`).
+
 ## Run the pipeline
 
 From the project directory, using Bash and standard Unix tools:
